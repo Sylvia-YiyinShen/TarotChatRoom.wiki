@@ -9,5 +9,3 @@ This is an iOS realtime chat demo adopting the several Firebase cloud service. Y
 [Realtime chat iOS demo (4) - Firebase Cloud Function](https://hadesmercury.blogspot.com/2019/02/realtime-chat-ios-demo-4-firebase-cloud.html)
 
 [Realtime chat iOS demo (5) - Firebase Cloud Messaging](https://hadesmercury.blogspot.com/2019/02/realtime-chat-ios-demo-5-firebase-cloud.html)
-
-
